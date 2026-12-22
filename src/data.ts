@@ -1,0 +1,88 @@
+import { Task } from './types';
+
+export const categories = {
+  work: { label: 'Work', emoji: '💼', color: 'bg-indigo-100 text-indigo-700' },
+  personal: { label: 'Personal', emoji: '🏡', color: 'bg-rose-100 text-rose-600' },
+  health: { label: 'Health', emoji: '🩺', color: 'bg-emerald-100 text-emerald-700' },
+  learning: { label: 'Learning', emoji: '📚', color: 'bg-sky-100 text-sky-700' },
+  errands: { label: 'Errands', emoji: '🧺', color: 'bg-amber-100 text-amber-700' },
+} as const;
+
+export const initialTasks: Task[] = [
+  {
+    id: 't1',
+    title: 'Prepare product launch deck',
+    category: 'work',
+    priority: 'high',
+    duration: 90,
+    completed: false,
+    aiScore: 96,
+    aiReason: 'Blocking the team demo at 2 PM',
+    createdAt: Date.now(),
+  },
+  {
+    id: 't2',
+    title: 'Morning run — 5km',
+    category: 'health',
+    priority: 'high',
+    duration: 45,
+    completed: false,
+    aiScore: 91,
+    aiReason: 'Energy for a focused afternoon',
+    createdAt: Date.now(),
+  },
+  {
+    id: 't3',
+    title: 'Reply to client feedback',
+    category: 'work',
+    priority: 'medium',
+    duration: 40,
+    completed: false,
+    aiScore: 78,
+    aiReason: 'Customer is waiting on a response',
+    createdAt: Date.now(),
+  },
+  {
+    id: 't4',
+    title: 'Read 20 pages of Atomic Habits',
+    category: 'learning',
+    priority: 'low',
+    duration: 30,
+    completed: true,
+    aiScore: 62,
+    aiReason: 'Low urgency, easy to schedule',
+    createdAt: Date.now(),
+  },
+  {
+    id: 't5',
+    title: 'Grocery pickup',
+    category: 'errands',
+    priority: 'medium',
+    duration: 35,
+    completed: false,
+    aiScore: 74,
+    aiReason: 'Needed for dinner tonight',
+    createdAt: Date.now(),
+  },
+  {
+    id: 't6',
+    title: 'Call family',
+    category: 'personal',
+    priority: 'low',
+    duration: 20,
+    completed: false,
+    aiScore: 55,
+    aiReason: 'Flexible, best in the evening',
+    createdAt: Date.now(),
+  },
+];
+
+export const weeklyData = [
+  { day: 'Mon', hours: 2.4 },
+  { day: 'Tue', hours: 3.1 },
+  { day: 'Wed', hours: 2.2 },
+  { day: 'Thu', hours: 3.8 },
+  { day: 'Fri', hours: 2.9 },
+  { day: 'Sat', hours: 1.6 },
+  { day: 'Sun', hours: 2.7 },
+];
